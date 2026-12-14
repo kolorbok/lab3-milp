@@ -1,0 +1,4 @@
+﻿scenario,status,cost,open_sites,demand,fixed,freight,branch_bound,branch_gap_percent,branch_nodes,seconds
+Базовый,optimal,1800.0,"S2, S3",116.0,1040.0,760.0,1800.0,0.0,11,0.020581443000025956
+Дефицитный,optimal,1866.0,"S1, S3, S5",116.0,1284.0,582.0,1866.0,0.0,9,0.013977044999990085
+Стрессовый,optimal,2209.0,"S1, S4, S6",145.0,1276.0,933.0,2209.0,0.0,3,0.010288152000043738

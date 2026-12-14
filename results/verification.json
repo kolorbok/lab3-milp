@@ -1,0 +1,911 @@
+{
+  "Базовый": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 1800.0,
+    "fixed": 1040.0,
+    "freight": 760.0,
+    "demand_error": 3.552713678800501e-15,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 0.0,
+    "opening_bounds_violation": 0.0,
+    "big_m_violation": 0.0,
+    "arc_link_violation": 0.0,
+    "integrality_error": 0.0,
+    "objective_error": 0.0,
+    "sites": [
+      {
+        "site": "S1",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 49.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S2",
+        "open": 1.0,
+        "load": 51.0,
+        "capacity": 54.0,
+        "big_m_reserve": 3.0
+      },
+      {
+        "site": "S3",
+        "open": 1.0,
+        "load": 65.0,
+        "capacity": 65.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S4",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S5",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 45.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S6",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C2",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C3",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C4",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C5",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C6",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C7",
+        "received": 16.999999999999996,
+        "demand": 17.0
+      },
+      {
+        "client": "C8",
+        "received": 13.0,
+        "demand": 13.0
+      }
+    ]
+  },
+  "Дефицитный": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 1866.0,
+    "fixed": 1284.0,
+    "freight": 582.0,
+    "demand_error": 0.0,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 0.0,
+    "opening_bounds_violation": 0.0,
+    "big_m_violation": 1.4210854715202004e-14,
+    "arc_link_violation": 0.0,
+    "integrality_error": 0.0,
+    "objective_error": 0.0,
+    "sites": [
+      {
+        "site": "S1",
+        "open": 1.0,
+        "load": 48.999999999999986,
+        "capacity": 49.0,
+        "big_m_reserve": 1.4210854715202004e-14
+      },
+      {
+        "site": "S2",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 54.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S3",
+        "open": 1.0,
+        "load": 32.5,
+        "capacity": 32.5,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S4",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S5",
+        "open": 1.0,
+        "load": 34.5,
+        "capacity": 45.0,
+        "big_m_reserve": 10.5
+      },
+      {
+        "site": "S6",
+        "open": 0.0,
+        "load": 1.4210854715202004e-14,
+        "capacity": 48.0,
+        "big_m_reserve": -1.4210854715202004e-14
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C2",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C3",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C4",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C5",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C6",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C7",
+        "received": 17.0,
+        "demand": 17.0
+      },
+      {
+        "client": "C8",
+        "received": 13.0,
+        "demand": 13.0
+      }
+    ]
+  },
+  "Стрессовый": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 2209.0,
+    "fixed": 1276.0,
+    "freight": 933.0,
+    "demand_error": 3.552713678800501e-15,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 0.0,
+    "opening_bounds_violation": 0.0,
+    "big_m_violation": 0.0,
+    "arc_link_violation": 0.0,
+    "integrality_error": 0.0,
+    "objective_error": 0.0,
+    "sites": [
+      {
+        "site": "S1",
+        "open": 1.0,
+        "load": 49.0,
+        "capacity": 49.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S2",
+        "open": -0.0,
+        "load": 0.0,
+        "capacity": 54.0,
+        "big_m_reserve": -0.0
+      },
+      {
+        "site": "S3",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 0.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S4",
+        "open": 1.0,
+        "load": 48.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S5",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 45.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S6",
+        "open": 1.0,
+        "load": 48.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 16.25,
+        "demand": 16.25
+      },
+      {
+        "client": "C2",
+        "received": 16.25,
+        "demand": 16.25
+      },
+      {
+        "client": "C3",
+        "received": 17.499999999999996,
+        "demand": 17.5
+      },
+      {
+        "client": "C4",
+        "received": 20.000000000000004,
+        "demand": 20.0
+      },
+      {
+        "client": "C5",
+        "received": 20.0,
+        "demand": 20.0
+      },
+      {
+        "client": "C6",
+        "received": 17.500000000000004,
+        "demand": 17.5
+      },
+      {
+        "client": "C7",
+        "received": 21.25,
+        "demand": 21.25
+      },
+      {
+        "client": "C8",
+        "received": 16.25,
+        "demand": 16.25
+      }
+    ]
+  },
+  "LP compact": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 1449.1111111111113,
+    "fixed": 830.1111111111112,
+    "freight": 619.0,
+    "demand_error": 7.105427357601002e-15,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 0.0,
+    "opening_bounds_violation": 0.0,
+    "big_m_violation": 4.440892098500626e-16,
+    "arc_link_violation": 0.0,
+    "integrality_error": 0.0,
+    "objective_error": 0.0,
+    "sites": [
+      {
+        "site": "S1",
+        "open": 1.0,
+        "load": 49.0,
+        "capacity": 49.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S2",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 54.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S3",
+        "open": 1.0,
+        "load": 65.0,
+        "capacity": 65.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S4",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S5",
+        "open": 0.044444444444444675,
+        "load": 2.0000000000000107,
+        "capacity": 45.0,
+        "big_m_reserve": -4.440892098500626e-16
+      },
+      {
+        "site": "S6",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 13.000000000000004,
+        "demand": 13.0
+      },
+      {
+        "client": "C2",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C3",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C4",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C5",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C6",
+        "received": 13.999999999999996,
+        "demand": 14.0
+      },
+      {
+        "client": "C7",
+        "received": 17.0,
+        "demand": 17.0
+      },
+      {
+        "client": "C8",
+        "received": 13.000000000000007,
+        "demand": 13.0
+      }
+    ]
+  },
+  "LP large-M": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 524.069725360486,
+    "fixed": 1.0697253604860748,
+    "freight": 523.0,
+    "demand_error": 0.0,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 0.0,
+    "opening_bounds_violation": 0.0,
+    "big_m_violation": 0.0,
+    "arc_link_violation": 0.0,
+    "integrality_error": 0.0,
+    "objective_error": 1.1368683772161603e-13,
+    "sites": [
+      {
+        "site": "S1",
+        "open": 0.00032653061224489796,
+        "load": 16.0,
+        "capacity": 49.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S2",
+        "open": 0.0004814814814814815,
+        "load": 26.0,
+        "capacity": 54.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S3",
+        "open": 0.00041538461538461537,
+        "load": 27.0,
+        "capacity": 65.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S4",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S5",
+        "open": 0.0003111111111111111,
+        "load": 14.0,
+        "capacity": 45.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S6",
+        "open": 0.0006875,
+        "load": 33.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C2",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C3",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C4",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C5",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C6",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C7",
+        "received": 17.0,
+        "demand": 17.0
+      },
+      {
+        "client": "C8",
+        "received": 13.0,
+        "demand": 13.0
+      }
+    ]
+  },
+  "MILP large-M": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 1800.0,
+    "fixed": 1040.0,
+    "freight": 760.0,
+    "demand_error": 3.552713678800501e-15,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 0.0,
+    "opening_bounds_violation": 0.0,
+    "big_m_violation": 0.0,
+    "arc_link_violation": 0.0,
+    "integrality_error": 0.0,
+    "objective_error": 0.0,
+    "sites": [
+      {
+        "site": "S1",
+        "open": -0.0,
+        "load": 0.0,
+        "capacity": 49.0,
+        "big_m_reserve": -0.0
+      },
+      {
+        "site": "S2",
+        "open": 1.0,
+        "load": 51.0,
+        "capacity": 54.0,
+        "big_m_reserve": 53949.0
+      },
+      {
+        "site": "S3",
+        "open": 1.0,
+        "load": 65.0,
+        "capacity": 65.0,
+        "big_m_reserve": 64935.0
+      },
+      {
+        "site": "S4",
+        "open": -0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": -0.0
+      },
+      {
+        "site": "S5",
+        "open": -0.0,
+        "load": 0.0,
+        "capacity": 45.0,
+        "big_m_reserve": -0.0
+      },
+      {
+        "site": "S6",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C2",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C3",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C4",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C5",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C6",
+        "received": 13.999999999999996,
+        "demand": 14.0
+      },
+      {
+        "client": "C7",
+        "received": 17.0,
+        "demand": 17.0
+      },
+      {
+        "client": "C8",
+        "received": 13.0,
+        "demand": 13.0
+      }
+    ]
+  },
+  "LP strong": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 1451.5111111111112,
+    "fixed": 830.1111111111112,
+    "freight": 621.4,
+    "demand_error": 3.552713678800501e-15,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 7.105427357601002e-15,
+    "opening_bounds_violation": 3.088926963674829e-16,
+    "big_m_violation": 7.721422068038177e-15,
+    "arc_link_violation": 5.25117583824721e-15,
+    "integrality_error": 0.0,
+    "objective_error": 0.0,
+    "sites": [
+      {
+        "site": "S1",
+        "open": 1.0,
+        "load": 49.0,
+        "capacity": 49.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S2",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 54.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S3",
+        "open": 1.0,
+        "load": 65.0,
+        "capacity": 65.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S4",
+        "open": -3.088926963674829e-16,
+        "load": -7.105427357601002e-15,
+        "capacity": 48.0,
+        "big_m_reserve": -7.721422068038177e-15
+      },
+      {
+        "site": "S5",
+        "open": 0.04444444444444482,
+        "load": 2.0000000000000093,
+        "capacity": 45.0,
+        "big_m_reserve": 7.549516567451064e-15
+      },
+      {
+        "site": "S6",
+        "open": -0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": -0.0
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 13.000000000000004,
+        "demand": 13.0
+      },
+      {
+        "client": "C2",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C3",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C4",
+        "received": 16.000000000000004,
+        "demand": 16.0
+      },
+      {
+        "client": "C5",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C6",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C7",
+        "received": 16.999999999999996,
+        "demand": 17.0
+      },
+      {
+        "client": "C8",
+        "received": 13.0,
+        "demand": 13.0
+      }
+    ]
+  },
+  "MILP strong": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 1799.9999999999995,
+    "fixed": 1040.0,
+    "freight": 759.9999999999995,
+    "demand_error": 6.394884621840902e-14,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 3.9968028886505635e-14,
+    "opening_bounds_violation": 0.0,
+    "big_m_violation": 0.0,
+    "arc_link_violation": 7.105427357601002e-15,
+    "integrality_error": 0.0,
+    "objective_error": 0.0,
+    "sites": [
+      {
+        "site": "S1",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 49.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S2",
+        "open": 1.0,
+        "load": 50.99999999999996,
+        "capacity": 54.0,
+        "big_m_reserve": 3.0000000000000426
+      },
+      {
+        "site": "S3",
+        "open": 1.0,
+        "load": 65.0,
+        "capacity": 65.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S4",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S5",
+        "open": 0.0,
+        "load": -1.7763568394002505e-14,
+        "capacity": 45.0,
+        "big_m_reserve": 1.7763568394002505e-14
+      },
+      {
+        "site": "S6",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 13.000000000000009,
+        "demand": 13.0
+      },
+      {
+        "client": "C2",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C3",
+        "received": 14.000000000000014,
+        "demand": 14.0
+      },
+      {
+        "client": "C4",
+        "received": 16.000000000000004,
+        "demand": 16.0
+      },
+      {
+        "client": "C5",
+        "received": 15.999999999999993,
+        "demand": 16.0
+      },
+      {
+        "client": "C6",
+        "received": 13.999999999999982,
+        "demand": 14.0
+      },
+      {
+        "client": "C7",
+        "received": 17.000000000000007,
+        "demand": 17.0
+      },
+      {
+        "client": "C8",
+        "received": 12.999999999999936,
+        "demand": 13.0
+      }
+    ]
+  },
+  "Жадный": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "cost": 1929.0,
+    "fixed": 1229.0,
+    "freight": 700.0,
+    "demand_error": 0.0,
+    "stock_violation": 0.0,
+    "flow_nonnegative_violation": 0.0,
+    "opening_bounds_violation": 0.0,
+    "big_m_violation": 0.0,
+    "arc_link_violation": 0.0,
+    "integrality_error": 0.0,
+    "objective_error": 0.0,
+    "sites": [
+      {
+        "site": "S1",
+        "open": 1.0,
+        "load": 49.0,
+        "capacity": 49.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S2",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 54.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S3",
+        "open": 1.0,
+        "load": 65.0,
+        "capacity": 65.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S4",
+        "open": 1.0,
+        "load": 2.0,
+        "capacity": 48.0,
+        "big_m_reserve": 46.0
+      },
+      {
+        "site": "S5",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 45.0,
+        "big_m_reserve": 0.0
+      },
+      {
+        "site": "S6",
+        "open": 0.0,
+        "load": 0.0,
+        "capacity": 48.0,
+        "big_m_reserve": 0.0
+      }
+    ],
+    "clients": [
+      {
+        "client": "C1",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C2",
+        "received": 13.0,
+        "demand": 13.0
+      },
+      {
+        "client": "C3",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C4",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C5",
+        "received": 16.0,
+        "demand": 16.0
+      },
+      {
+        "client": "C6",
+        "received": 14.0,
+        "demand": 14.0
+      },
+      {
+        "client": "C7",
+        "received": 17.0,
+        "demand": 17.0
+      },
+      {
+        "client": "C8",
+        "received": 13.0,
+        "demand": 13.0
+      }
+    ]
+  }
+}
